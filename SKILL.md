@@ -23,6 +23,10 @@ Use `$inbox-forensic-action-operator-skill` when this campaign feeds a broader i
 
 Verify current history before any authorized send and read back native Sent afterward. Reuse the existing authorized tracker rather than creating local recipient/log files; no duplicate sends, new scheduled loops or payments follow from a comparison request.
 
+## Volume economics (owner, 12 November 2026)
+
+Providers are unlimited; time and tokens are not. Email every provider found for the category and location that has a contact route. Do not pre-qualify, rank or research providers one by one before sending: the replies do the qualifying. One discovery pass, one send loop, one reply-parsing pass. The only filters are a provider already contacted in this campaign and the sender rule below.
+
 ## Mode Resolver
 
 Classify the request before acting:
